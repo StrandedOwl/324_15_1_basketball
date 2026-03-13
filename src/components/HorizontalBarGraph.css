@@ -1,0 +1,22 @@
+.bargraph {
+    width: 200px;
+    height: 40px;
+    background-color: #f2f2f2;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.bar {
+    height: 100%;
+    border-radius: 5px;
+    background-color: #007bff;
+    transition: width 0.5s ease-in-out;
+}
+
+.value {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 5px;
+}
