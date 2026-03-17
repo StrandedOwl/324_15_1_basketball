@@ -1,5 +1,6 @@
 import PropTypes from 'prop-types';
 import HorizontalBarGraph from "./HorizontalBarGraph.jsx";
+import GrowingBarGraph from '@bbwpr/growing-bar-graph';
 
 export default function Team({label, name, setName, points, maxpoints, setPoints, disabled}) {
 
@@ -30,6 +31,11 @@ export default function Team({label, name, setName, points, maxpoints, setPoints
                    disabled={(disabled) ? "disabled" : ""}
                    onClick={() => onClickButtonEvent()}/>
             <HorizontalBarGraph
+                value={points}
+                maxvalue={maxpoints}
+                barwidthpx={200}
+            />
+            <GrowingBarGraph
                 value={points}
                 maxvalue={maxpoints}
                 barwidthpx={200}
