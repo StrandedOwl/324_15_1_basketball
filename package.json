@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "@bbwpr/growing-bar-graph": "^1.0.8",
+    "@strandedowl/score-ring": "^1.0.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4"
   },

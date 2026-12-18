@@ -1,0 +1,42 @@
+{
+  "name": "@strandedowl/score-ring",
+  "version": "1.0.0",
+  "description": "React component: animated circular progress ring for scores (M324 exercise)",
+  "type": "module",
+  "main": "./dist/score-ring.cjs",
+  "module": "./dist/score-ring.js",
+  "exports": {
+    ".": {
+      "import": "./dist/score-ring.js",
+      "require": "./dist/score-ring.cjs"
+    }
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "component",
+    "progress",
+    "score"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "prop-types": "^15.8.1"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.0",
+    "react": "^19.2.4",
+    "vite": "^5.0.0"
+  }
+}

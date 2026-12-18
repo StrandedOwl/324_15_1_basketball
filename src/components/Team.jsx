@@ -1,6 +1,7 @@
 import PropTypes from 'prop-types';
 import HorizontalBarGraph from "./HorizontalBarGraph.jsx";
 import GrowingBarGraph from '@bbwpr/growing-bar-graph';
+import ScoreRing from '@strandedowl/score-ring';
 
 export default function Team({label, name, setName, points, maxpoints, setPoints, disabled}) {
 
@@ -39,6 +40,11 @@ export default function Team({label, name, setName, points, maxpoints, setPoints
                 value={points}
                 maxvalue={maxpoints}
                 barwidthpx={200}
+            />
+            <ScoreRing
+                value={points}
+                maxvalue={maxpoints}
+                label="Punkte"
             />
         </>
     )
